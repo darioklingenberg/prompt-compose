@@ -6,7 +6,7 @@
 ;; Version: 0.1.0
 ;; Package-Requires: ((emacs "28.1") (markdown-mode "2.6"))
 ;; Keywords: tools, convenience, ai
-;; URL: https://github.com/dakling/prompt-compose
+;; URL: https://github.com/darioklingenberg/prompt-compose
 
 ;; This file is not part of GNU Emacs.
 
